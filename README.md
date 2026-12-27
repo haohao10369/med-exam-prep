@@ -1,6 +1,6 @@
 # 本科医学生期末备考开源资料库（Med Exam Prep）
 
-> 面向临床医学、基础医学及相关专业本科生的期末复习资料库，按学期持续整理重点笔记、PPT 汇总、历年/复习题库与离线刷题网页。当前已上线**大二上**两门课程：**《生理学》**（参考人民卫生出版社第 10 版教材）与**《健康教育与健康促进》**。
+> 面向临床医学、基础医学及相关专业本科生的期末复习资料库，按学期持续整理重点笔记、PPT 汇总、历年/复习题库与离线刷题网页。当前已上线**大二上**两门课程：**《生理学》**（参考人民卫生出版社第 10 版教材）与 **《健康教育与健康促进》**。
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Status: Active](https://img.shields.io/badge/Status-Active-brightgreen.svg)](#学科路线图)
@@ -84,7 +84,7 @@ med-exam-prep/
 详细目录与使用步骤见 [大二上/健康教育/README.md](大二上/健康教育/README.md)。
 
 1. **离线刷题（推荐）**：下载 [健康教育刷题系统.html](大二上/健康教育/健康教育刷题系统.html) 到本地，直接双击用浏览器打开即可离线练习（内置 287 题：单选 205、名解 49、填空 14、多选 10、简答 9）。
-2. **增量导入 24 级真题**：点击网页右上角**「导入题库」**，选择下载好的 [24级真题补充题库.json](大二上/健康教育/题库/24级真题补充题库.json)，即可额外导入 45 条 24 级真题（含 44 道完整题与 1 段残缺案例背景）。
+2. **增量导入 24 级真题**：点击网页右上角 **「导入题库」**，选择下载好的 [24级真题补充题库.json](大二上/健康教育/题库/24级真题补充题库.json)，即可额外导入 45 条 24 级真题（含 44 道完整题与 1 段残缺案例背景）。
 3. **重点 PPT 浏览与无损下载**：
    - 轻量压缩版（仓库直存，**17.78 MiB** / 18,644,099 字节，132 页）：[期末重点汇总（压缩版）.pptx](大二上/健康教育/期末重点汇总（压缩版）.pptx)
    - 无损原版（**127.14 MiB** / 133,313,803 字节）：[GitHub Release `v0.2-health-education`](https://github.com/haohao10369/med-exam-prep/releases/tag/v0.2-health-education) · [直接下载原版 PPTX](https://github.com/haohao10369/med-exam-prep/releases/download/v0.2-health-education/Health-Education-Final-Key-Points-Original.pptx)
